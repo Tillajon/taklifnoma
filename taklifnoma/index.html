@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Xayrulla ❤️ Muxayyoxon</title>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Загрузка -->
+    <div id="loader">
+      <div class="loader-heart">❤</div>
+    </div>
+
+    <!-- Лепестки -->
+    <div id="petals"></div>
+
+    <!-- Музыка -->
+    <audio id="music" loop>
+      <source src="Alex Warren - Ordinary (1).mp3" type="audio/mpeg" />
+    </audio>
+
+    <button id="musicBtn">
+      <i class="fa-solid fa-music"></i>
+    </button>
+
+    <!-- Главный экран -->
+    <section class="hero">
+      <div class="overlay"></div>
+
+      <div class="hero-content">
+        <h3>Wedding Invitation</h3>
+
+        <h1>Xayrulla</h1>
+
+        <div class="heart">❤</div>
+
+        <h1>Muxayyoxon</h1>
+
+        <p class="date">28 July 2026 • 19:00</p>
+
+        <a href="#invite" class="btn"> Открыть приглашение </a>
+      </div>
+    </section>
+
+    <!-- Приглашение -->
+
+    <section id="invite" class="glass">
+      <h2>Ассалому алайкум!</h2>
+
+      <p>
+        Ҳурматли азиз меҳмон! Сизни ҳаётимиздаги энг бахтли кун — никоҳ
+        тўйимизга самимий таклиф этамиз.
+      </p>
+
+      <h3>💍 Xayrulla ❤️ Muxayyoxon</h3>
+
+      <div class="info">
+        <div class="card">
+          <i class="fa-solid fa-calendar-days"></i>
+
+          <h4>Сана</h4>
+
+          <p>28 июль 2026</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-clock"></i>
+
+          <h4>Вақт</h4>
+
+          <p>19:00</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-location-dot"></i>
+
+          <h4>Манзил</h4>
+
+          <p>Eski Qovunchi<br />Yangiyo'l</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Таймер -->
+
+    <section class="timer">
+      <h2>Тўйга қолди</h2>
+
+      <div class="countdown">
+        <div>
+          <span id="days">00</span>
+          <small>Кун</small>
+        </div>
+
+        <div>
+          <span id="hours">00</span>
+          <small>Соат</small>
+        </div>
+
+        <div>
+          <span id="minutes">00</span>
+          <small>Дақиқа</small>
+        </div>
+
+        <div>
+          <span id="seconds">00</span>
+          <small>Сония</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Локация -->
+
+    <section class="glass">
+      <h2>Тўйхона</h2>
+
+      <h3>Eski Qovunchi</h3>
+
+      <p>Yangiyo'l</p>
+
+      <a
+        class="btn"
+        href="https://yandex.com/navi/org/eski_qovunchi/180579063824?si=trx6d8w4ec351td7tfdtzf83v8"
+        target="_blank"
+      >
+        <i class="fa-solid fa-map-location-dot"></i>
+
+        Маршрут
+      </a>
+    </section>
+
+    <!-- RSVP -->
+
+    <footer>
+      Xayrulla ❤️ Muxayyoxon
+
+      <br />
+
+      28 July 2026
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
